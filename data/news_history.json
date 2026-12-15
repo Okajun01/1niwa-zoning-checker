@@ -1,6 +1,76 @@
 {
-  "last_updated": "2026-12-14 09:54",
+  "last_updated": "2026-12-15 15:57",
   "articles": [
+    {
+      "date": "2026-12-15",
+      "title": "令和6年度札幌市宿泊施設バリアフリー化補助事業",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYczFJazNzQmZnUHJDSEYwNXljRzd6N2RhUTRKM0lWZHhxS3hqZnQ4VnJyeEdYX2N5Y1dPWmtma0pzQXZoRWlSalNiUXlPMVlja0hWb1FCUQ?oc=5",
+      "category": "補助金・助成金",
+      "importance": "中",
+      "source": "札幌市",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-15",
+      "title": "【観光立国・その夢と現実 81】小説「明治の気骨」第2巻（4） 小原健史",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RZlhweGNDTzJaeWpVS3VTbTVKTWs0LWhUVVFBQWR2bjA1emF4LXRqTHpjZ2NqRDJJTGpoZzJQR1llVGpvdWxHYXFQNEVnaWd5M0pVNg?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "観光経済新聞",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-15",
+      "title": "世界旅行ツーリズム協議会、日本政府を表彰、観光分野の官民連携を評価、2026年のインバウンド消費は10兆円と予測",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiYU80VlU5b0YybzhsYXVwZlBpWkNSNUljTDh0QzBRanZYYlh6NEgwb3FXTGVMbGZ1UmxJNjZUNTQwRFFuY3lEQW8zckxkOEhnelZVYw?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "トラベルボイス",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-14",
+      "title": "インバウンドが自動車を抜く日も夢ではない、日本の地方に眠る「隠れた宝石」とは",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tMGU2cnJTeXl6dEVXVXNGYmpPZkdBZEtNVFVDdnpaazBxdDZScUFWSEhrbEJqbEFGYUpsaHpPN1hySEJIQXFEZlVqSkc3ck1wTEZ0WHp3?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "JBpress",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-14",
+      "title": "三重：訪日旅行客 災害時守る 三重県、マニュアル策定へ：地域ニュース",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSWdzc1FQME5fTDMzdWxRUlpLcjlkYUN2SFpmS3I0aVdsR19FSjJMRmhHclRCdERfTHFsazExTW9iWlhkdmVramJNeklNcUZoM2dWN3c0aThvcHRGNlRRRGNjUGJiYVpPUlQ0TFlB?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "読売新聞",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-15",
+      "title": "ブッキング・ドットコム経由で宿泊予約した旅行者の経済効果を推計、訪日・国内客の消費は3.1兆円、訪日客は宿泊・飲食に6割",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3Y2MzRk5GMmREUTloVlJhcWhMYzZ1RW5XOWpKMk5NY21IVUhPNzlwd0MzRVdld0ZSSjV0R05wQU8yUkQ5SU1xa3Z0dk1yUjJraGlTSA?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "トラベルボイス",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-15",
+      "title": "東京都豊島区、民泊の99%がルール違反 16日から一律で規制強化",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaERkMnBOdFJWT3p5b2d4NmhTVkx1YlpNRmd1Nk5JZ0JHTVZUWmk3NXBONjZmSTZjcXI2c0htdmRJWWwwYXo5MUdRbmtfMEt2SVh6aGxjV3c3X2RNS3pXWFA3cTU0WjBYamVoMA?oc=5",
+      "category": "民泊・住宅宿泊事業",
+      "importance": "高",
+      "source": "日本経済新聞",
+      "impact_memo": ""
+    },
     {
       "date": "2026-12-14",
       "title": "インバウンド旅行者の「手ぶら観光」を支える手荷物配送サービス『APEX24』が「おもてなしセレクション2026」を受賞",
@@ -4930,76 +5000,6 @@
       "importance": "中",
       "source": "フーズチャネル",
       "impact_memo": "1NIWAは東京都23区で簡易宿所を目指しており、地方の民泊支援サービスは直接的な競合ではない。しかし、インバウンド需要の取り込みや遊休不動産活用、効率的なチェックインシステム導入といった視点は、1NIWAの事業戦略やシステム選定において参考になる可能性がある。"
-    },
-    {
-      "date": "2026-09-21",
-      "title": "ニュースワード「住宅宿泊事業法」",
-      "summary": "住宅宿泊事業法（民泊新法）は、年間営業日数180日上限などの規制を設け、健全な民泊の普及を目指す法律である。",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CR1YzLWFFdGlOVmlIMExZRUdYaEFqTFFGWHhYWktrNXc2UUY0MEVrRlZXWUZVWFFDRzQ3d2dEcm9WUVV4SG85bml0WHd0N3ZQY01nRmp3Y2M3Z0VJTFE?oc=5",
-      "category": "民泊・住宅宿泊事業",
-      "importance": "中",
-      "source": "時事通信ニュース",
-      "impact_memo": "1NIWAは旅館業法に基づく簡易宿所を目指しており、民泊新法とは異なる規制下にあるため直接的な影響は小さい。しかし、民泊市場の動向や規制強化は、簡易宿所への需要シフトや競合環境に間接的に影響を与える可能性がある。"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "民泊トラブル 規制強化はやむを得ない【社説】",
-      "summary": "民泊における騒音やゴミなどのトラブルが社会問題化しており、住民生活への影響を考慮すると、民泊規制の強化は避けられないという見解が社説で示されています。",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPaDJnOEY2cXB2N0F2Z1k2R25IWWdERm80djBWaGJWelU0Z0I2ek9jaUo1aGY0UkVuVU9tcDRmaWtvdHhJOTBOV25mYm05MHdmbU96MU96MWlkaUdMNjhFTVFzbDAyUDBWT1ZGaWpITC0?oc=5",
-      "category": "民泊・住宅宿泊事業",
-      "importance": "高",
-      "source": "世界日報DIGITAL",
-      "impact_memo": "民泊トラブルによる規制強化の動きは、宿泊施設全般に対する世間の目を厳しくする可能性があり、1NIWAが簡易宿所を運営する際も、近隣住民との良好な関係構築やトラブル防止策の徹底がより一層重要となります。"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "8月の訪日外客数は310万人 スペイン・イタリアで単月最高、12市場で8月の記録を更新 ほか：訪日ラボ 今週の注目記事5選",
-      "summary": "8月の訪日外客数は310万人を記録し、スペイン・イタリアを含む12市場で単月最高を更新するなど、インバウンド需要が引き続き堅調に推移している。",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01eVdmYmJEQ1VyZ0RBN1lPV01yRy1wRkhQa1lsTnU0dXZxdUxiUDA3QVNMc3FMQUdLLXdNQWNQUDQ3RVBFOHRFaTVFYmtlaXNFaFRiSmNMbXhpSzAxaEpKYnBVTmRvamc?oc=5",
-      "category": "観光・インバウンド",
-      "importance": "中",
-      "source": "訪日ラボ",
-      "impact_memo": "訪日外客数の堅調な増加は、東京都23区で簡易宿所を開業する1NIWAにとって、安定した宿泊需要が見込めることを示唆しており、事業計画の確度を高める要因となる。"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "観光庁が訪日客6000万人へ施策強化 地方誘客や宿泊業DX、省力化投資を推進",
-      "summary": "観光庁は訪日客6000万人達成に向け、地方誘客、宿泊業のDX推進、省力化投資支援などの施策を強化する方針を打ち出した。",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNlY4V2daRk5kdW1TdWZ4SzVWVm1vUWFBQV9vbzJzekJuLWZwLWJqUFBtU0h2cUc3UVoxdXNaSzdVMGgyOFVzZlRyeUxDazZsUG1JTldlYm9NQTlvRjFJS05oMVJXcTY2UTg5ZG1pcjhrZ0lxcUctZUptZzUtSlJIa29pbkMxdw?oc=5",
-      "category": "観光・インバウンド",
-      "importance": "中",
-      "source": "projectdesign.jp",
-      "impact_memo": "宿泊業のDXや省力化投資への支援は、開業を目指す1NIWAにとって、効率的な運営体制の構築や初期投資の負担軽減に繋がる可能性があり、事業計画に組み込むべき要素となる。"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "鹿児島県、福岡空港経由の訪日客に向け九州新幹線の片道相当額を補助 県内宿泊が条件",
-      "summary": "鹿児島県が、福岡空港経由で訪れる訪日外国人観光客に対し、県内宿泊を条件に九州新幹線の片道相当額を補助する施策を開始した。",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TV2Q2XzJiQzRJNDJqTDV2dlkyT3hPTEpmRE0yczJJQWgtMXl2MGRkaFNEcF9JUGcyVVpKeDQxdWJWS0lqNmhzdGp2ODJDQWkxVFAtdWgwRk9Ha1FDMnRaVk1oVy0wa3JPNUxldVJJNmxfelk?oc=5",
-      "category": "観光・インバウンド",
-      "importance": "中",
-      "source": "訪日ラボ",
-      "impact_memo": "この記事は地方自治体のインバウンド誘致策であり、東京都23区で簡易宿所を目指す1NIWAには直接的な影響はないが、地方の取り組みからインバウンド誘致のヒントを得ることはできる。"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "国内主要ホテルの客室単価が1万8000円超え インバウンド需要が牽引し高稼働を維持",
-      "summary": "国内主要ホテルの客室単価が1万8000円を超え、インバウンド需要の回復が牽引し、高稼働率を維持している。",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oZDExaWtjUDlmZVJtbnZmWnBVTW5EaC1MSkJ3S1FBbzFjQXd4ZkVQc28tcy10a284eXVTVG1JMDJXd1NjYXBKSnRkZXZHTDZaVXVF?oc=5",
-      "category": "観光・インバウンド",
-      "importance": "中",
-      "source": "東京報道新聞",
-      "impact_memo": "インバウンド需要の好調と客室単価の上昇は、1NIWAが簡易宿所として開業した際の収益性向上に繋がるポジティブな市場環境を示しており、事業計画の策定において有利な要素となる。"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "毎小ニュース：社会 各地で民泊に規制強化 騒音やゴミが問題に",
-      "summary": "全国各地で民泊による騒音やゴミの問題が深刻化し、これに対応するため民泊への規制強化が進められている。",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fa2RwYjdkWl9lNDhPd0dibllwQkJ1ZnZfRXFheUZPTjMyUURZZW5MdEtHOUh2ak5laUFWMVpmN1RTYTBWVFMzQUFFdkNVMWpzcjN1bWJQMjF2RHlpVnQxMkZwWV9uWGNNaV9DMVhzb0diZw?oc=5",
-      "category": "民泊・住宅宿泊事業",
-      "importance": "高",
-      "source": "毎日新聞",
-      "impact_memo": "民泊規制の強化は、競合である民泊の減少や需要の簡易宿所へのシフトを促す可能性があり、1NIWAの事業にとっては追い風となる可能性がある。"
     }
   ]
 }
