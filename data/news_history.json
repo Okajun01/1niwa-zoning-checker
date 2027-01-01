@@ -1,6 +1,66 @@
 {
-  "last_updated": "2026-12-31 02:19",
+  "last_updated": "2027-01-01 02:31",
   "articles": [
+    {
+      "date": "2027-01-01",
+      "title": "【私の視点 観光羅針盤 551】2027年 地方観光に吹く三つの追い風 吉田博詞",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52eFp0eWhGVDNYV1JrQldUckJHNEFITkZ1cEl0UkU0aVNEbVJvUVBUdHlRNG15YTFqc0pSajhxNTFMRXprVnNkdElreXZhNzZmN2tONQ?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "観光経済新聞",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-31",
+      "title": "上海のインバウンド客が初の1000万人突破、「週末弾丸旅行」の韓国人観光客が中心―中国メディア",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTN2cm8tMVZIM3I3aHFVaFRrMEw4YlFmSVZQdWVLV21ROEU1ZGxlOHdYdzQ4MXlGRGRPNkdlNURneGQ0aEpYSG5tVlp2elhYbkJza2JGQlB3V0N3UmprWk5odXVDcUhYbFI3TmlWbjk4bTYwTVAydzV5RTQxWDlQdTZ6VnpIRDjSAYwBQVVfeXFMT3BGZXc4QjFwY0lDdE03d0NuUGsxU2dGZGdqOFZjc0pPM0RCUkE3OWhfTTcxYlRNeUNNbUFKWnp1MGVHeUVzc3ZDcGhySi1vd0l0OUoxbzRWVTJHdVZ4QWNHdGJIY1JYUHhkVWo4dENwUy1BVGFsaE1zQ0xnZ1FNcGtsN21POWNxUFdBR1Y?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "ｄメニューニュース",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-31",
+      "title": "精進料理を「吐きそう」と酷評したスペイン人女性に批判殺到",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53TTBfX0JzXzJxSGE5LVZCRFB1U1lEdGN2RFNFT25RV1dWdUI5cGhfU3liT1hfVWtQSl93S05uZkluMlRTakRNWHZmRGIzQUU?oc=5",
+      "category": "観光・インバウンド",
+      "importance": "中",
+      "source": "現代ビジネス",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-28",
+      "title": "豊中市住宅宿泊事業の適正な運営の確保に関する条例（素案）への意見募集について",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJOVhQaUt1UmVPajI0OXNMXzNxbEhSOUNlVTdfbW1jcTNVRk9ncEE1eVZCQUdrVng4TzIySG15YjE5SlpkVTdRcU4ySVJBNHJ0WFAzZUlHUnl6aWJDZC1zNEs1emRnMEp2cTQzQ3FlOVJGVGRaQ2Mxb2pR?oc=5",
+      "category": "民泊・住宅宿泊事業",
+      "importance": "中",
+      "source": "豊中市",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-31",
+      "title": "東京・豊島区の“民泊の規制強化”条例がきょうから施行 営業日数の短縮や新規開業の制限 民泊の適正運営は「1％未満」 既存事業者にも一律適用",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDY2g0U2s4d1hOdno4ZTRnRU9ZWTFnTmZZRFBIWmpocTRub2hyakpQMGtmaGl6U3BwWWNsV3ZxVUpWSG1YbXg2Q2NKb0Z2SE5NN1M5ZkZ3X1NNbkdE?oc=5",
+      "category": "民泊・住宅宿泊事業",
+      "importance": "高",
+      "source": "TBS NEWS DIG",
+      "impact_memo": ""
+    },
+    {
+      "date": "2026-12-31",
+      "title": "苦情増加、民泊に独自規制 大阪市、騒音対策で条例案",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kSG8zbXFDdEp5VVVZWEdobzBkMEpLUkFKcG9YZmU1MHZTZWVCT3FUWGJhTFlPSkp2NzZRTkwzUXRZTjRNcEdmUEE0cFE5YjhoTmVnVFFwWUxadw?oc=5",
+      "category": "民泊・住宅宿泊事業",
+      "importance": "中",
+      "source": "山陽新聞",
+      "impact_memo": ""
+    },
     {
       "date": "2026-12-30",
       "title": "木村観光庁長官、2026年は「全体として堅調」 訪日市場が多様化",
@@ -4940,66 +5000,6 @@
       "importance": "高",
       "source": "デイリー新潮",
       "impact_memo": "1NIWAは旅館業法に基づく合法的な簡易宿所を目指しており、この議論は合法的な宿泊施設と違法な民泊との区別を明確にし、1NIWAが地域社会に受け入れられるための正当性を強調する機会となり得る。"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "東京都世田谷区、住宅地で｢家主不在型｣民泊の新設禁止 緩和見直し",
-      "summary": "東京都世田谷区が、住宅地における家主不在型民泊の新設を禁止する方向で、以前の規制緩和案を見直すことを決定した。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSExXT0VDbU80bG9MNDU4LTcyNXdQUkx6aWItbmhVc0diSjAyRlBjOTB6bWJReWkzeTZhYjV1ZjhaZ21femtaM2dOeE5kZTYxNWVkUXlKMUVkMXIwRVNSS0tOMTJlZmUzQjdsUQ?oc=5",
-      "category": "民泊・住宅宿泊事業",
-      "importance": "高",
-      "source": "日本経済新聞",
-      "impact_memo": "1NIWAは旅館業法に基づく簡易宿所であり民泊規制の直接的な対象ではないが、世田谷区で物件を探す場合、住宅地における宿泊施設の新規開設に対する住民の警戒感が非常に高いことを示しており、地域住民への丁寧な説明と理解を得るための努力が不可欠となる。"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "東京・世田谷区長、民泊の規制「緩和」案の見直し表明 反対の声多く [東京都]",
-      "summary": "東京・世田谷区長が、住民からの強い反対意見を受け、民泊規制の緩和案を見直すことを表明した。",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aQklRMURKd1RBN09jVVEyOEpESXBFb1MxaGRMN2hmTU5CckM2X2cwZGtGbU1iUndHQzhzU3hxcVJfR3RZUEprZDY4XzRTWDBrczRGa1ZhT29UYXJGajlPZjd4UWQ2U3M?oc=5",
-      "category": "民泊・住宅宿泊事業",
-      "importance": "高",
-      "source": "朝日新聞",
-      "impact_memo": "1NIWAは旅館業法に基づく簡易宿所であり民泊規制の直接的な影響は受けないが、世田谷区のような住民の反対が強い地域では、簡易宿所の新規開設に対しても同様の懸念が示される可能性があり、物件探しや地域説明において慎重な対応が求められる。"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "【練馬区】民泊の騒音・ごみを住民任せにしない 今のルールで暮らしは守れるか",
-      "summary": "練馬区において、民泊による騒音やごみ問題が住民の生活を脅かしており、現行ルールでは不十分であるため、区によるより積極的な対応が求められている。",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WRGRsQ09TdHJ6anU4MVJCd2lFQVkyczE3ekc1RkJEVlc5WXFtUnBRb251TzNhVlJCVmpSSFA4NVdVZENSOHlPZ191bWJXYUc0dUhHUFJFWDNXRzVkSVoyVTdzaGE2SmZNM0xQRFhhbFlUQXpkcTV4OXFwOFM1dw?oc=5",
-      "category": "民泊・住宅宿泊事業",
-      "importance": "中",
-      "source": "岩瀬たけしウェブサイト",
-      "impact_memo": "1NIWAは旅館業法に基づく簡易宿所であり民泊とは異なるが、練馬区で物件を探す場合、民泊問題への住民の懸念が簡易宿所にも波及する可能性があり、近隣住民との良好な関係構築とトラブル防止策がより一層重要となる。"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "「土産品等を活用した多摩・島しょ観光プロモーション事業助成金」第2回募集開始|10月",
-      "summary": "東京都は、多摩・島しょ地域の土産品等を活用した観光プロモーション事業に対する助成金の第2回募集を開始した。",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85dGZLa1BsOHp0QUQzOUVlNWlIM2FsY1MxY0FrdTlpUUFsWWpWcDN3c2E2UENzeTQwZ3pRQlRVbmM4N0pqUnZIcU1xS0JVSy1Fb0lCLWJNVjNpTFZsSzViR1RyRkh6QkpqVFBWSkV5VVZ1ZS14?oc=5",
-      "category": "補助金・助成金",
-      "importance": "高",
-      "source": "都庁総合ホームページ",
-      "impact_memo": "1NIWAは東京都23区での簡易宿所事業を目指しており、この助成金は多摩・島しょ地域の土産品プロモーションが対象のため直接的な関連はないが、東京都が観光関連事業に助成金を提供している事例として、将来的なプロモーション戦略立案の参考になる。"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "「多摩・島しょの新たな観光の魅力創出支援事業助成金」第2回募集開始|10月",
-      "summary": "東京都は、多摩・島しょ地域における新たな観光の魅力を創出するための支援事業助成金の第2回募集を開始した。",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wYjZwZnVUTmJ2MlR0d1hWTTU3N3FPZnFhYlJFNmhyN1NEeUsybC1qdGxodkkyQW5iMFQwZ0ZuR2loREo2WlFrOTE3dmFNSEpNenV1ZUJlQU9XMnNVcVVpNFllaUlNWk5FMFN3SFRQNVpKUEdn?oc=5",
-      "category": "補助金・助成金",
-      "importance": "高",
-      "source": "都庁総合ホームページ",
-      "impact_memo": "1NIWAは東京都23区での事業展開を目指しており、この助成金は多摩・島しょ地域が対象のため直接的な適用はないが、東京都が観光振興に積極的であること、地域限定の助成金が存在することを知るきっかけとなる。"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "「宿は地域のショーケース」 北と南の宿泊業リーダーが語る持続可能な観光の未来",
-      "summary": "宿泊業のリーダーたちが、宿が地域の魅力を発信する「ショーケース」としての役割を担い、持続可能な観光の未来を築く重要性について議論している。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95cnByRndiWmZNSU5mU3Y1Z1JPazRqb05xQXNjdENHWm1rZVZzYldickF3ZHlzOGpHNDlvNWduRUFzUWliWE1Oa1phTEJBanBrdXd1cw?oc=5",
-      "category": "観光・インバウンド",
-      "importance": "中",
-      "source": "観光経済新聞",
-      "impact_memo": "1NIWAは東京都23区で簡易宿所を運営するにあたり、単なる宿泊施設としてだけでなく、地域の文化や魅力を発信する拠点となるようなコンセプトを取り入れることで、差別化と地域貢献を図ることができる。"
     }
   ]
 }
